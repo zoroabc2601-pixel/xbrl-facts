@@ -1,0 +1,56 @@
+{
+  "author": "Zoro",
+  "bugs": {
+    "url": "https://github.com/zoroabc2601-pixel/xbrl-facts/issues"
+  },
+  "description": "Parse XBRL 2.1 instance documents and Inline XBRL (iXBRL) filings into typed facts with resolved contexts, units, dimensions and exact decimal values. Zero dependencies.",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "default": "./src/index.js",
+      "import": "./src/index.js",
+      "types": "./index.d.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "index.d.ts",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "homepage": "https://github.com/zoroabc2601-pixel/xbrl-facts#readme",
+  "keywords": [
+    "xbrl",
+    "ixbrl",
+    "inline-xbrl",
+    "esef",
+    "sec",
+    "edgar",
+    "ifrs",
+    "us-gaap",
+    "financial-reporting",
+    "xbrl-json"
+  ],
+  "license": "MIT",
+  "main": "./src/index.js",
+  "name": "xbrl-facts",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zoroabc2601-pixel/xbrl-facts.git"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "sideEffects": false,
+  "type": "module",
+  "types": "./index.d.ts",
+  "version": "0.2.0"
+}
